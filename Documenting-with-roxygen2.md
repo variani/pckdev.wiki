@@ -2,6 +2,17 @@
 
 Objective: avoid 'R CMD check' error "Undocumented S4 classes".
 
+Rules
+
+* One can have three parts of code: class declaration, class constructor and a wrapper function.
+* Documenting part 1
+    * @name tag: "Sensor-class".
+    * @rdname tag: "Sensor-class".
+    * @exportClass tag: "Sensor".
+* Documenting parts 2 and 3
+    * Use @rdname the same as in part 1 ("Sensor-class").
+    * The @alias tags will be added respectively.
+
 Part 1: declaration of the class.
     
     #' Class Sensor.
@@ -59,4 +70,3 @@ Resulted file "Sensor-class.Rd".
     
       Wrapper function Sensor.
     }
-
