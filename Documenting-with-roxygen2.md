@@ -3,6 +3,11 @@
 Objective: avoid 'R CMD check' error "Undocumented S4 classes".
 
 Part 1: declaration of the class.
+
+`
+test
+`
+
     
     #' Class Sensor.
     #'
