@@ -3,13 +3,6 @@
 Objective: avoid 'R CMD check' error "Undocumented S4 classes".
 
 Part 1: declaration of the class.
-
-`
-test
-df
-df
-`
-
     
     #' Class Sensor.
     #'
@@ -23,4 +16,30 @@ df
         type = "character", num = "numeric"),  
       validity = validSensor
     )
+
+Part 2: constructor of the class.
+
+    #' Constructor method of Sensor Class.
+    #'
+    #' @name Sensor
+    #' @rdname Sensor-class
+    setMethod("initialize", "Sensor", function(.Object,
+      type = "character", num = "numeric", ...)  
+    { 
+      if(missing(type)) type <- "polymeric"
+      if(missing(num)) num <- 1  
+          
+      validObject(.Object)      
+      return(.Object)
+    })
+
+Part 3: wrapper function (optional).
+
+
+    #' Wrapper function Sensor.
+    #'
+    #' @name Sensor
+    #' @rdname Sensor-class
+    #' @export
+    Sensor <- function(...) new("Sensor", ...) 
 
