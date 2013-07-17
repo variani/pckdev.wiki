@@ -1,4 +1,6 @@
-[S4 classes](#wiki-s4-classes)
+
+* [S4 classes](#wiki-s4-classes)
+* [S4 methods](#wiki-s4-methods)
 
 # <a name="s4-classes"/> S4 classes
 
@@ -73,7 +75,7 @@ Resulted file "Sensor-class.Rd".
       Wrapper function Sensor.
     }
 
-# S4 methods
+# <a name="s4-methods"/> S4 methods
 
 Objective: avoid 'R CMD check' error "Undocumented S4 methods".
 
