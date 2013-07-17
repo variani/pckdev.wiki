@@ -70,3 +70,69 @@ Resulted file "Sensor-class.Rd".
     
       Wrapper function Sensor.
     }
+
+# S4 methods
+
+Objective: avoid 'R CMD check' error "Undocumented S4 methods".
+
+## Methods in separated files
+
+Part 1: setGeneric
+
+    #' Method num.
+    #' @name num
+    #' @rdname num-methods
+    #' @exportMethod num
+    setGeneric("num", function(x) standardGeneric("num"))
+
+    #' Method type.
+    #' @name type
+    #' @rdname type-methods
+    #' @exportMethod type
+    setGeneric("type", function(x) standardGeneric("type"))
+
+Part 2: setMethod
+
+    #' @rdname num-methods
+    #' @aliases num,ANY-method
+    setMethod("num", "ANY", function(x) x@num)
+
+    #' @rdname type-methods
+    #' @aliases type,Sensor-method
+    setMethod("type", "Sensor", function(x) x@type)
+
+# Methods in file of the class
+
+Part 1: setGeneric
+
+    #' Method csd.
+    #' @name Sensor-class
+    #' @rdname Sensor-class
+    #' @exportMethod csd
+    setGeneric("csd", function(x) standardGeneric("csd"))
+
+    #' Method ssd.
+    #' @name Sensor-class
+    #' @rdname Sensor-class
+    #' @exportMethod ssd
+    setGeneric("ssd", function(x) standardGeneric("ssd"))
+
+    #' Method dsd.
+    #' @name Sensor-class
+    #' @rdname Sensor-class
+    #' @exportMethod dsd
+    setGeneric("dsd", function(x) standardGeneric("dsd"))
+
+Part 2: setMethod
+
+    #' @rdname Sensor-class
+    #' @aliases csd,Sensor-method
+    setMethod("csd", "Sensor", function(x) x@csd)
+
+    #' @rdname Sensor-class
+    #' @aliases ssd,Sensor-method
+    setMethod("ssd", "Sensor", function(x) x@ssd)
+
+    #' @rdname Sensor-class
+    #' @aliases dsd,Sensor-method
+    setMethod("dsd", "Sensor", function(x) x@dsd)
