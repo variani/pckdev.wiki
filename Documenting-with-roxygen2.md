@@ -101,7 +101,27 @@ Part 2: setMethod
     #' @aliases type,Sensor-method
     setMethod("type", "Sensor", function(x) x@type)
 
-# Methods in file of the class
+Resulted file `num-methods.Rd`.
+
+    \name{num}
+    \alias{num}
+    \alias{num,ANY-method}
+    \title{Method num.}
+    \description{
+      Method num.
+    }
+
+Rsulted file `type-methods.Rd`.
+
+    \name{type}
+    \alias{type}
+    \alias{type,Sensor-method}
+    \title{Method type.}
+    \description{
+      Method type.
+    }
+
+## Methods in file of the class
 
 Part 1: setGeneric
 
@@ -136,3 +156,37 @@ Part 2: setMethod
     #' @rdname Sensor-class
     #' @aliases dsd,Sensor-method
     setMethod("dsd", "Sensor", function(x) x@dsd)
+
+Resulted file `Sensor-class.Rd`.
+
+
+    \name{Sensor-class}
+    \alias{Sensor}
+    \alias{Sensor-class}
+    \alias{csd}
+    \alias{csd,Sensor-method}
+    \alias{dsd}
+    \alias{dsd,Sensor-method}
+    \alias{ssd}
+    \alias{ssd,Sensor-method}
+    \title{Method csd.}
+    \usage{
+      Sensor(...)
+    }
+    \arguments{
+      \item{...}{constructor parameters.}
+    }
+    \description{
+      Method csd.
+
+      Method ssd.
+
+      Method dsd.
+
+      Class \code{Sensor} defines a gas sensor device.
+
+      Constructor method of Sensor Class.
+
+      Wrapper function Sensor.
+    }
+
