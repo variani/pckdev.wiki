@@ -1,4 +1,3 @@
-
 * [S4 classes](#wiki-s4-classes)
 * [S4 methods](#wiki-s4-methods)
 
@@ -79,7 +78,7 @@ Resulted file "Sensor-class.Rd".
 
 Objective: avoid 'R CMD check' error "Undocumented S4 methods".
 
-## Methods in separated files
+## Methods in separated Rd files
 
 Part 1: setGeneric
 
@@ -125,7 +124,7 @@ Rsulted file `type-methods.Rd`.
       Method type.
     }
 
-## Methods in file of the class
+## Methods in one file of the class
 
 Part 1: setGeneric
 
