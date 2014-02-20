@@ -8,6 +8,9 @@ Workflow and project organization
 Git scripts and tools
 * [Git submodule helper scripts & gui](https://github.com/kollerma/git-submodule-tools)
 
+# Git on the web
+
+* [creating folders on github.com without using git](http://stackoverflow.com/a/18791455): typing the path with slashes like "/".
 
 # Basic git commands
 
