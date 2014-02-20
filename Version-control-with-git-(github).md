@@ -9,7 +9,7 @@ Git scripts and tools
 * [Git submodule helper scripts & gui](https://github.com/kollerma/git-submodule-tools)
 
 
-# Git commands
+# Basic git commands
 
 References
 
