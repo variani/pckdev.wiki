@@ -43,6 +43,11 @@ git commit -m 'first commit'
 git push origin master
 ```
 
+# Clone a single repo
+
+```
+git clone -b gh-pages --single-branch https://github.com/variani/thesis.git thesis-gh-pages
+```
 
 # Clone a github repo
 
