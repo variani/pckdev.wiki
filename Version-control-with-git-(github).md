@@ -8,6 +8,11 @@ Workflow and project organization
 Git scripts and tools
 * [Git submodule helper scripts & gui](https://github.com/kollerma/git-submodule-tools)
 
+# Configuration of git
+
+* https://help.github.com/articles/caching-your-github-password-in-git/
+* https://help.github.com/articles/remembering-your-github-username-or-email/
+
 # Git on the web
 
 * [creating folders on github.com without using git](http://stackoverflow.com/a/18791455): typing the path with slashes like "/".
