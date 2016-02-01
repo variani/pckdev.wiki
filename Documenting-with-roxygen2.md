@@ -1,5 +1,24 @@
+* [S3 classes/methods](#wiki-s3-classes)
 * [S4 classes](#wiki-s4-classes)
 * [S4 methods](#wiki-s4-methods)
+
+# <a name="s3-classes"/> S3 classes
+
+Source: http://stackoverflow.com/questions/7198758/roxygen2-how-to-properly-document-s3-methods
+
+An example based on roxygen2:
+
+```
+#' S3 class MyClass.
+#' @exportClass MyClass
+#
+
+#' @export MyMethod
+MyMethod <- function(x, ...) UseMethod("MyMethod)
+
+#' @export 
+MyMethod.MyClass <- function(object, data , sName="s" , yName="y" , ...)
+```
 
 # <a name="s4-classes"/> S4 classes
 
