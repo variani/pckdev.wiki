@@ -1,4 +1,12 @@
-# Check 
+# Build
+
+- Windows: https://www.biostat.wisc.edu/~kbroman/Rintro/Rwinpack.html
+
+## Build binary files
+
+- Windows: http://win-builder.r-project.org/
+    
+# Fix errors 
 
 ## Error: non-ascci symbols
 
